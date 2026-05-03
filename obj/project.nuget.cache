@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "G9hXKK2TWHQ=",
+  "success": true,
+  "projectFilePath": "D:\\SEM 4 PRAK KPL\\TP_MODUL10_103022400055\\TP_MODUL10_103022400055\\TP_MODUL10_103022400055.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Muhammad Radhi\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "C:\\Users\\Muhammad Radhi\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
